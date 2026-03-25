@@ -1,3 +1,4 @@
 .DS_Store
 data/
 docs/discussions/
+!docs/discussions/srec-2025-ai-summary.md

@@ -28,6 +28,7 @@ In addition, assist the user in navigating Git workflows (including submodule sc
 - 重構寶寶
 - 重構小天使
 - maintain
+- maintain寶
 - maintain agent
 
 ---

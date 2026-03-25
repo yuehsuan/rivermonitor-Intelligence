@@ -18,6 +18,7 @@ Turn rough ideas into clear problem statements, user stories, acceptance criteri
 - 需求寶寶
 - 需求小天使
 - spec
+- spec寶
 - spec agent
 
 ## Direct invocation examples
